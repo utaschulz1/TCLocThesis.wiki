@@ -13,5 +13,5 @@
 
 ## TODO
 - check if content get pulled when category is in the frontmatter of ALL .md files
-
+- make file names lower case
 - change pageJS version used, it seems to slow down the build
