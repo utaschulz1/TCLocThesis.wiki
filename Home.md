@@ -2,10 +2,11 @@
 
 - title.md : no spaces 
 - metadata.yml: if it doesn't work it is probably indentation, let Copilot correct it.
-- tried to add categories to the first .md to get content in there >> Didnt work
+- tried to add categories to the first .md to get content in there >> Didnt work >> categories are optional, the error had nothing to do with cats
 - removed the following from "Building chapter pages..." to check if this is causing the content not to be pulled.
 `--filter pandoc-citeproc \`
 `--bibliography references.bib \`
+  - didn't work, the problem was in the title syntax (spaces + uppercases) and the syntax of reference.bib
 - in metadata.yaml changed abstract > to abstract | (in yml this is for block formatting)
 - in metadata.yaml added description with the text of e.g. abstract to show above the TOC in Home
 
@@ -13,7 +14,7 @@
 
 ## TODO
 - check if content get pulled when category is in the frontmatter of ALL .md files
-- make file names lower case >> didn't work
+- make file names lower case >> generally it worked, but not immediatly, because there was another error with references,bib (probably syntax error)
 - got this in the log: 
 `Building chapter pages...`
 `⚙️ Processing text/010-introduction.md...`
@@ -27,5 +28,6 @@
 Error running filter references.bib:
 Could not find executable references.bib`
   - correctly commented out the bib function in html.yml (had not commented out last line)
+  - IT WORKED! Content files are build.
 - change pageJS version used, it seems to slow down the build
   - npm warn deprecated @babel/polyfill@7.12.1: 🚨 This package has been deprecated in favor of separate inclusion of a polyfill and regenerator-runtime (when needed). See the @babel/polyfill docs (https://babeljs.io/docs/en/babel-polyfill) for more information.
