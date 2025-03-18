@@ -13,5 +13,13 @@
 
 ## TODO
 - check if content get pulled when category is in the frontmatter of ALL .md files
-- make file names lower case
+- make file names lower case >> didn't work
+  - got this in the log: 
+`Building chapter pages...`
+`⚙️ Processing text/010-introduction.md...`
+`Error reading bibliography file references.bib:`
+`(line 376, column 1):`
+`unexpected 'p'`
+  - => uncommented diteproc and bibliography in html.yml settings file
 - change pageJS version used, it seems to slow down the build
+  - npm warn deprecated @babel/polyfill@7.12.1: 🚨 This package has been deprecated in favor of separate inclusion of a polyfill and regenerator-runtime (when needed). See the @babel/polyfill docs (https://babeljs.io/docs/en/babel-polyfill) for more information.
