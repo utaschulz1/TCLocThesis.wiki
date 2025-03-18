@@ -20,11 +20,12 @@
 `Error reading bibliography file references.bib:`
 `(line 376, column 1):`
 `unexpected 'p'`
-  - => uncommented citeproc and bibliography in html.yml settings file => didn't solve the problem
+  - => commented out citeproc and bibliography in html.yml settings file => didn't solve the problem
   - got this error:
 `Building chapter pages...
 ⚙️ Processing text/010-introduction.md...
 Error running filter references.bib:
 Could not find executable references.bib`
+  - correctly commented out the bib function in html.yml (had not commented out last line)
 - change pageJS version used, it seems to slow down the build
   - npm warn deprecated @babel/polyfill@7.12.1: 🚨 This package has been deprecated in favor of separate inclusion of a polyfill and regenerator-runtime (when needed). See the @babel/polyfill docs (https://babeljs.io/docs/en/babel-polyfill) for more information.
