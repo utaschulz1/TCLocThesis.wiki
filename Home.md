@@ -9,7 +9,8 @@
   - didn't work, the problem was in the title syntax (spaces + uppercases) and the syntax of reference.bib
 - in metadata.yaml changed abstract > to abstract | (in yml this is for block formatting)
 - in metadata.yaml added "description" with the text of e.g. abstract to show above the TOC in Home
-- corrected path to images in .md (was img/ but folder is names images
+- corrected path to images in .md (was img/ but folder is named images)
+- tried to create bibliography in html output, which was commented out in the html.yml file. So I uncommented it.That actually worked: it adds the bibliography to the end of each chapter. It worked after I corrected the syntax (missing commas) in the references.bib file
 
 
 
