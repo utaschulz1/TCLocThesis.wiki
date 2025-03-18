@@ -8,7 +8,8 @@
 `--bibliography references.bib \`
   - didn't work, the problem was in the title syntax (spaces + uppercases) and the syntax of reference.bib
 - in metadata.yaml changed abstract > to abstract | (in yml this is for block formatting)
-- in metadata.yaml added description with the text of e.g. abstract to show above the TOC in Home
+- in metadata.yaml added "description" with the text of e.g. abstract to show above the TOC in Home
+- corrected path to images in .md (was img/ but folder is names images
 
 
 
