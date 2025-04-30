@@ -33,3 +33,26 @@ Could not find executable references.bib`
   - IT WORKED! Content files are build.
 - change pageJS version used, it seems to slow down the build
   - npm warn deprecated @babel/polyfill@7.12.1: 🚨 This package has been deprecated in favor of separate inclusion of a polyfill and regenerator-runtime (when needed). See the @babel/polyfill docs (https://babeljs.io/docs/en/babel-polyfill) for more information.
+Why using PAgedJS at all? It is not very supported and buggy when installing locally.
+> The script references settings/pdf.yml, which defines the use of pagedjs-cli as the engine for PDF generation. This indicates that while Pandoc orchestrates the conversion process, it relies on PagedJS for rendering the final PDF output.
+WHAT I CHANGED FOR PDF:
+1. workflow file: installed tinyTeX
+.sh: uncommented pdf
+
+2. settings pdf.yaml: 
+- from: markdown to: PDF (instead of html)
+- template: default
+- pdf-engine: pdflatex , 
+- citeproc true
+TODO: Add style (APA file)
+
+`citeproc: true`
+`bibliography:`
+  `- references.bib`
+`# Optional: Specify a citation style`
+`csl: styles/apa.csl  # Example path to a citation style file`
+
+deleted template pdf.html and lantern.latex.tex (didn't work), using default, which I added a s a file just for information. Parameters can be set in the metadata file.
+
+PROBLEM TinyTeX not installing as GitHub action:
+
