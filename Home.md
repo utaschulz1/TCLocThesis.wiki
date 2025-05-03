@@ -54,9 +54,9 @@ TODO: Add style (APA file)
 
 deleted template pdf.html and lantern.latex.tex (didn't work), using default, which I added a s a file just for information. Parameters can be set in the metadata file.
 
-PROBLEM TinyTeX not installing as GitHub action SOLVED updated
+PROBLEM TinyTeX not installing as GitHub action SOLVED updated to newest github action command
 
-PROBLEM "lonly item" error message not allowing creation of pdf SOLVED by using newest pandoc github action with explicit version.
+PROBLEM "lonly item" error message not allowing creation of pdf SOLVED by using newest pandoc github action command with explicit version.
 
-PROBLEM No error message, site created, but no PDF in github pages, but works fine locally. SOLVED by first creating a tex file and then a pdf from the tex.
+PROBLEM No error message, site created, but no PDF in github pages, but works fine locally. SOLVED not sure how, but adde mkdir -p _temp in the pdf function, even though it was present globally in lantern.sh
 
