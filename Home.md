@@ -63,3 +63,4 @@ PROBLEM No error message, site created, but no PDF in github pages, but works fi
 Added image slider on top for presentation
 
 Moved Theme Switcher to the top and enlarged it for usability.
+TODO adjust "light, Dark" to symbols on content html, too.
