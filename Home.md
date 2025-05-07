@@ -60,3 +60,6 @@ PROBLEM "lonly item" error message not allowing creation of pdf SOLVED by using 
 
 PROBLEM No error message, site created, but no PDF in github pages, but works fine locally. SOLVED not sure how, but adde mkdir -p _temp in the pdf function, even though it was present globally in lantern.sh
 
+Added image slider on top for presentation
+
+Moved Theme Switcher to the top and enlarged it for usability.
